@@ -1,0 +1,3 @@
+[submodule "Vendor/swift-argument-parser"]
+	path = Vendor/swift-argument-parser
+	url = https://github.com/apple/swift-argument-parser.git
